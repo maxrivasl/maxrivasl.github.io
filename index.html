@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Portafolio académico de Maximilian Rivas, estudiante de Ingeniería en Sistemas." name="description"/>
+  <title>
+   Maximilian Rivas | Portafolio
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="data.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <header class="header">
+   <nav aria-label="Principal" class="wrap nav">
+    <a class="brand" href="#inicio">
+     <span class="brand-mark">
+      MR
+      <span>
+       .
+      </span>
+     </span>
+    </a>
+    <div class="navlinks">
+     <a class="active" data-i="home" href="#inicio">
+      Inicio
+     </a>
+     <a data-i="projects" href="#proyectos">
+      Proyectos
+     </a>
+     <a data-i="about" href="#sobre">
+      Sobre mí
+     </a>
+     <a data-i="contact" href="#contacto">
+      Contacto
+     </a>
+    </div>
+    <div class="controls">
+     <button aria-label="Change language" id="language">
+      EN
+     </button>
+     <button aria-label="Cambiar tema" id="theme" title="Cambiar tema">
+      ☀
+     </button>
+     <a class="nav-contact" data-i="talk" href="#contacto">
+      Hablemos
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main class="wrap">
+   <section class="hero" id="inicio">
+    <div>
+     <h1>
+      Maximilian
+      <br/>
+      Rivas
+     </h1>
+     <h2 class="role" data-i="role">
+      Estudiante de Ingeniería en Sistemas
+     </h2>
+     <p class="intro" data-i="intro">
+      Transformando ideas en soluciones tecnológicas mediante el desarrollo de software y el aprendizaje continuo.
+     </p>
+     <div class="actions">
+      <a class="primary" data-i="explore" href="#proyectos">
+       Explorar proyectos
+      </a>
+      <a class="secondary github-link" href="https://github.com/maxrivasl" rel="noopener noreferrer" target="_blank">
+       GitHub
+      </a>
+     </div>
+    </div>
+    <div class="identity">
+     <div class="orbit">
+      <div class="ring">
+      </div>
+      <div class="ring inner">
+      </div>
+      <svg aria-label="Monograma MR" role="img" viewbox="0 0 200 140">
+       <path d="M39 108V34L75 82L111 34V108M127 108V34H146Q174 34 174 56T127 78M147 78L177 108" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+       </path>
+      </svg>
+     </div>
+     <p class="motto">
+      BUILD. LEARN. INNOVATE.
+     </p>
+     <p class="muted" data-i="identity">
+      Desarrollo de software &amp; tecnología
+     </p>
+     <div class="identity-list">
+      <div>
+       <span>
+        ◇
+       </span>
+       Frontend Development
+      </div>
+      <div>
+       <span>
+        ◇
+       </span>
+       Backend Development
+      </div>
+      <div>
+       <span>◇</span>
+       Game Development
+      </div>
+     </div>
+    </div>
+   </section>
+   <section aria-label="Resumen" class="metrics">
+    <div>
+     <strong>
+      03
+     </strong>
+     <span data-i="featured">
+      Proyectos destacados
+     </span>
+    </div>
+    <div>
+     <strong>
+      02
+     </strong>
+     <span data-i="privateRepos">
+      Repositorios privados
+     </span>
+    </div>
+    <div>
+     <strong>
+      01
+     </strong>
+     <span data-i="publicRepos">
+      Repositorio público
+     </span>
+    </div>
+   </section>
+   <section class="section" id="proyectos">
+    <p class="eyebrow" data-i="work">
+     MI TRABAJO
+    </p>
+    <h2 data-i="featured">
+     Proyectos destacados
+    </h2>
+    <p class="muted" data-i="projectIntro">
+     Dos componentes del sistema SPARE y un proyecto de desarrollo de videojuegos en Unity.
+    </p>
+    <div class="projects" id="project-list">
+    </div>
+   </section>
+   <section class="section about" id="sobre">
+    <div>
+     <p class="eyebrow" data-i="profile">
+      MI PERFIL
+     </p>
+     <h2 data-i="about">
+      Sobre mí
+     </h2>
+     <p data-i="bio">
+      Soy estudiante de Ingeniería en Sistemas, interesado en el desarrollo de aplicaciones web, la integración frontend y backend y el desarrollo de videojuegos. Busco fortalecer mis conocimientos mediante proyectos académicos y prácticos.
+     </p>
+     <h3 data-i="education">
+      Formación académica
+     </h3>
+     <p class="muted" data-i="degree">
+      Ingeniería en Sistemas · En curso
+     </p>
+    </div>
+    <div>
+     <p class="eyebrow">
+      STACK
+     </p>
+     <h2 data-i="tech">
+      Tecnologías
+     </h2>
+     <div class="stack">
+      <span>
+       Angular
+      </span>
+      <span>
+       TypeScript
+      </span>
+      <span>
+       HTML
+      </span>
+      <span>
+       CSS
+      </span>
+      <span>
+       NestJS
+      </span>
+      <span>
+       PostgreSQL
+      </span>
+      <span>
+       TypeORM
+      </span>
+      <span>
+       Git &amp; GitHub
+      </span>
+      <span>Unity</span>
+      <span>Unity Input System</span>
+      <span>TextMesh Pro</span>
+     </div>
+    </div>
+   </section>
+   <section class="section contact" id="contacto">
+    <p class="eyebrow" data-i="contact">
+     Contacto
+    </p>
+    <h2 data-i="connect">
+     Conectemos
+    </h2>
+    <p class="muted" data-i="contactText">
+     Conoce mi perfil y mi actividad de desarrollo en GitHub.
+    </p>
+    <a class="primary github-link" href="https://github.com/maxrivasl" rel="noopener noreferrer" target="_blank">
+     GitHub
+    </a>
+   </section>
+  </main>
+  <footer class="wrap footer">
+   ©
+   <span id="year">
+   </span>
+   Maximilian Rivas
+   <span>
+    · Portfolio
+   </span>
+  </footer>
+ </body>
+</html>
